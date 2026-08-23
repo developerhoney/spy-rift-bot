@@ -1,3 +1,11 @@
+const http = require('http');
+
+// Render ko active/alive rakhne ke liye HTTP server
+http.createServer((req, res) => {
+  res.write("SPY RIFT BOT IS ALIVE!");
+  res.end();
+}).listen(process.env.PORT || 3000);
+
 require('dotenv').config();
 const { Client, GatewayIntentBits, AttachmentBuilder, EmbedBuilder } = require('discord.js');
 const path = require('path');
